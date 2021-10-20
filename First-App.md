@@ -32,7 +32,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screen shot*   
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/master/New%20Folder%20With%20Items/app211-enrollments/tests/Image%2020-10-2021%20at%2013.02.jpeg)    
+![Enrolments Tests Stage 1](
 
 *To be replaced by a link to the students own text file*  
 
