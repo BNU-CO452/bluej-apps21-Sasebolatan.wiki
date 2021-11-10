@@ -45,7 +45,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 *To be replaced by the student*
 
-![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/master/New%20Folder%20With%20Items/app212-grades/Screenshot%202021-11-10%20at%2010.45.08.png)
 
 ## Testing Stage 1
 
