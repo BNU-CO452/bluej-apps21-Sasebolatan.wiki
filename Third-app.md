@@ -75,8 +75,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. No user interface 
+2. No prices for the product 
+3. No Information about the suppliers for the product 
+4. You can't search for a specific product 
+5. Indication for low stock when product is lower than 5
