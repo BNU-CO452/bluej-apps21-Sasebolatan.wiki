@@ -49,7 +49,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 *to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/7a59fb5c6f99418bb20c340fb31d814cef776988/New%20Folder%20With%20Items/app213-products/Screenshot%202021-11-17%20at%2007.51.24.png)
 
 *this image should be replaced by a screen shot taken by the student*
 
