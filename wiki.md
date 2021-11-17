@@ -98,5 +98,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1.You can add multiple modules to a course.
 2.No proper GUI (Graphical User Interface) is given.
 3.Limited to one assignment per module, seeing that you can only have one mark per module.
-4.Limited due to the number of courses that you can add, only 4.
+4.Limited due to the number of courses that you can add, only 
 5.This marking system is limited to the small numbers of students, seeing that it would be inadequate.
