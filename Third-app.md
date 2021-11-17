@@ -63,6 +63,7 @@ Test stage 2 of your app by:-
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/b3128fa64b8dc10199f82595e0e5791b9287c055/New%20Folder%20With%20Items/app213-products/Screenshot%202021-11-17%20at%2010.31.42.png)
 
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/ceda56b4c98331fa4607722a926a85f8dac11e42/New%20Folder%20With%20Items/app213-products/REMOVE%20.png)
 
