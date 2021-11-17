@@ -95,8 +95,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/da42c62ee30e380649aa4e86f750b5fc65972e61/New%20Folder%20With%20Items/app212-grades/Screenshot%202021-11-17%20at%2001.49.23.png)
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1.You can add multiple modules to a course.
+2.No proper GUI (Graphical User Interface) is given.
+3.Limited to one assignment per module, seeing that you can only have one mark per module.
+4.Limited due to the number of courses that you can add, only 4.
+5.This marking system is limited to the small numbers of students, seeing that it would be inadequate.
