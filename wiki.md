@@ -85,7 +85,7 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>New Folder With Items/app212-grades/Screenshot 2021-11-17 at 01.46.23.png/em>
+<em>https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/master/New%20Folder%20With%20Items/app212-grades/Screenshot%202021-11-10%20at%2010.45.08.png</em>
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/master/New%20Folder%20With%20Items/app212-grades/tests/testing.txt     
 [Link to the Terminal Window Tests Stage 2]()
