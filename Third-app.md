@@ -51,7 +51,6 @@ Test your app by:-
 *to be replaced by the student*
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/7a59fb5c6f99418bb20c340fb31d814cef776988/New%20Folder%20With%20Items/app213-products/Screenshot%202021-11-17%20at%2007.51.24.png)
 
-*this image should be replaced by a screen shot taken by the student*
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
@@ -65,10 +64,12 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/ceda56b4c98331fa4607722a926a85f8dac11e42/New%20Folder%20With%20Items/app213-products/REMOVE%20.png)
+
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/ceda56b4c98331fa4607722a926a85f8dac11e42/New%20Folder%20With%20Items/app213-products/STOCKLEVEL%20LOW.png)
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/7a59fb5c6f99418bb20c340fb31d814cef776988/New%20Folder%20With%20Items/app213-products/tests/new.txt)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Sasebolatan/blob/ceda56b4c98331fa4607722a926a85f8dac11e42/New%20Folder%20With%20Items/app213-products/tests/JAY.TXT)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
@@ -79,4 +80,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. No prices for the product 
 3. No Information about the suppliers for the product 
 4. You can't search for a specific product 
-5. Indication for low stock when product is lower than 5
+5. Takes time to change products incase of receiving new products
